@@ -6,6 +6,7 @@ export const createItem = async (data) => {
 
   // Check whether an item with the same item code already exists.
   const existingItem = await Item.findOne({
+    
     itemCode: data.itemCode.toUpperCase()
   });
 
