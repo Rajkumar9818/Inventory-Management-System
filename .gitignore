@@ -1,0 +1,14 @@
+# Dependencies
+node_modules/
+
+# Environment variables (NEVER push your JWT_SECRET or MongoDB URI!)
+.env
+.env.local
+
+# Build outputs
+dist/
+build/
+
+# Logs & OS files
+*.log
+.DS_Store
